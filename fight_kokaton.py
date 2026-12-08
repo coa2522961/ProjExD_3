@@ -177,7 +177,7 @@ def main():
     bombs = [Bomb((255, 0, 0), 10) for _ in range(NUM_OF_BOMBS)]
     beams = []
     exps = []
-    beam = None  # ゲーム初期化時にはビームは存在しない
+    
     clock = pg.time.Clock()
     score = Score()
     tmr = 0
